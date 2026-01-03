@@ -1,0 +1,7 @@
+{
+  "name": "IMCR - 内蒙古租车行业协会平台",
+  "description": "内蒙古租车行业协会综合平台，包含用户自驾预订、商户运营管理和协会监管指挥后台。",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
